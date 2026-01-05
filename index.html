@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="c.css">
+
+    <title>Document</title>
+</head>
+
+<body class="bg-[#00AEEF] m-0 p-0 h-screen">
+
+    <header class="w-full xl:h-[103px] h-[84px] mb-16 ">
+        <div class="max-w-[1200px] mx-auto h-full flex justify-between items-center  ">
+
+            <div id="logo" class="w-[319px] h-auto relative xl:right-[10px] m-[20px] xl:m-auto   ">
+                <a href="#" class="font-normal text-[19px] leading-[33px] text-[rgb(252,252,252)] flex items-center gap-2">
+                    <img src="assets/images/logo_transparent_curved.webp"
+                         alt="Company Logo"
+                         class="w-[63px] h-[63px] object-contain shrink-0">
+                </a>
+            </div>
+
+          <nav id="menu" class="w-[68vw] min-w-[200px] 2xl:w-[34vw] h-auto relative left-[4px] lg:w-[60.7vw] overflow-hidden transition-all duration-300 ease-in-out max-h-0 xl:max-h-full xl:flex top-[230px] xl:top-auto bg-white xl:bg-transparent">
+
+              <ul class="flex flex-col xl:flex-row justify-between gap-[4px] xl:text-white text-black w-full  ">
+        
+                    <li>
+                        <a href="#" class="flex items-center justify-center bg-transparent text-[rgb(236,0,140)] font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  whitespace-nowrap">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            Med Legal
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            Speakers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            Sponsors
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-blackfont-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            FAQs
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            Blogs
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center justify-center xl:text-white text-black font-sans text-[16.32px] font-bold h-[46.3229px] p-[13px]  hover:text-[rgb(236,0,140)] whitespace-nowrap">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        <div class="flex justify-between items-center sm:gap-2 lg:gap-8 relative sm:bottom-2 xl:bottom-auto">
+                <div id="headerbtn" class="w-[180px] bg-[rgb(255,93,212)] box-border text-[16.32px] py-[11.8px] px-[30px] text-center m-6 relative left-[35px]">
+                <a href="#" class="font-bold text-white text-center leading-4 whitespace-nowrap">
+                    Get Tickets Now
+                </a>
+            </div>
+           <button id="menu-btn" class="xl:hidden flex items-center justify-center text-white m-6" title="Toggle menu">
+  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+  </svg>
+</button>
+        </div>
+</div>
+        </div>
+    </header>
+
+    
+    <footer class="bg-[#00AEEF] text-white py-10 font-sans">
+  <div class="max-w-[1200px] mx-auto flex flex-wrap gap-6 px-4">
+    <div class="flex-1 min-w-[160px]">
+      <h3 class="text-2xl mb-4 font-bold">Contact Info</h3>
+      <ul class="space-y-2">
+        <li class="hover:text-[rgb(236,0,140)]">(833) 832-2727</li>
+        <li class="hover:text-[rgb(236,0,140)]"><a href="mailto:info@nwchiroexpo.com" class="hover:text-[rgb(236,0,140)]">info@nwchiroexpo.com</a></li>
+        <li class="hover:text-[rgb(236,0,140)]">1303 Central Ave S #206, Kent, WA 98032</li>
+      </ul>
+    </div>
+    <div class="flex-1 min-w-[160px]">
+      <h3 class="text-2xl mb-4 font-bold">Follow us:</h3>
+      <ul class="space-y-2">
+        <li><a href="https://www.instagram.com" target="_blank" class="hover:text-[rgb(236,0,140)]">Instagram</a></li>
+      </ul>
+    </div>
+    <div class="flex-1 min-w-[160px]">
+      <h3 class="text-2xl mb-4 font-bold">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="/" class="hover:text-[rgb(236,0,140)]">Home</a></li>
+        <li><a href="/med-legal" class="hover:text-[rgb(236,0,140)]">Med Legal</a></li>
+        <li><a href="/sponsors" class="hover:text-[rgb(236,0,140)]">Sponsors</a></li>
+        <li><a href="/about-us" class="hover:text-[rgb(236,0,140)]">About Us</a></li>
+        <li><a href="/blog" class="hover:text-[rgb(236,0,140)]">Blog</a></li>
+        <li><a href="/faq" class="hover:text-[rgb(236,0,140)]">FAQ</a></li>
+        <li><a href="/contact-us" class="hover:text-[rgb(236,0,140)]">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="flex-1 min-w-[160px]">
+      <h3 class="text-2xl mb-4 font-bold ">Private Links</h3>
+      <ul class="space-y-2">
+        <li><a href="/become-a-speaker" class="hover:text-[rgb(236,0,140)]">Become a Speaker</a></li>
+        <li><a href="/become-an-exhibitor" class="hover:text-[rgb(236,0,140)]">Become an Exhibitor</a></li>
+        <li><a href="/become-a-sponsor" class="hover:text-[rgb(236,0,140)]">Become a Sponsor</a></li>
+      </ul>
+    </div>
+    <div class="flex-1 min-w-[200px]">
+      <h3 class="text-2xl mb-4 font-bold">Newsletter Signup</h3>
+      <form action="#" method="POST" class="flex flex-col gap-2">
+        <input type="email" name="email" placeholder="Email" required
+               class="px-4 py-2 text-gray-900 rounded focus:outline-none bg-white">
+        <button type="submit" class="px-4 py-2 bg-pink-400 text-white font-bold rounded">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="text-center mt-6 border-t border-white/50 pt-4 text-sm px-4">
+    © 2025 NW Chiro Expo. All Rights Reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
